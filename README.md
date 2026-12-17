@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="./assets/maru-house.svg" alt="Maru House υ´• ﻌ •`υ" width="100%">
+<img src="./assets/maru-house-83855eaa.svg" alt="Maru House υ´• ﻌ •`υ" width="100%">
 
 </div>
